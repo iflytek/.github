@@ -27,7 +27,6 @@ We build open-source AI models, agent infrastructure, automation tools, and deve
 | **[MemFlywheel](https://github.com/iflytek/memflywheel)** | File-native memory and learning for agent harnesses: recall before execution, learn after each run, and turn repeated workflows into reusable skills. |
 | **[iFly-Skills](https://github.com/iflytek/iFly-Skills)** | Official collection of reusable AI skills for speech, OCR, translation, proofreading, and multimodal understanding. |
 | **[Astron Harness Tutorial](https://github.com/iflytek/astron-harness-tutorial)** | Hands-on guides for AStudio, Loomy, and AstronClaw, including a bilingual documentation automation case powered by Spark-X2.6-4B. [Read online](https://astronclaw-tutorial.space/) |
-| **[Astron Bifrost](https://github.com/iflytek/astron-bifrost)** | Claude Code plugin for connecting to iFLYTEK's model services and managing Coding Plan subscriptions. |
 
 ### MCP & Enterprise Integration
 
